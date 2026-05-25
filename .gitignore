@@ -1,3 +1,7 @@
 node_modules/
 dist/
 .env
+
+# WhatsApp session data (contains auth tokens – keep out of git)
+.wwebjs_auth/
+.wwebjs_cache/
